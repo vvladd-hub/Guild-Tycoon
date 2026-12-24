@@ -1,0 +1,12 @@
+# Только демонстрационные материалы
+*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/Scripts/
+!/Scripts/**/
+!/Scripts/**/*.cs
+!/Characters/
+!/Characters/*.fbx
+!/docs/
+!/docs/*.md
